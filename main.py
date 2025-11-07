@@ -12,3 +12,6 @@ import os
 
 pytest.main()
 os.system('allure generate ./report/xml -o ./report/html --clean')
+
+if __name__ == '__main__':
+    print('a')
